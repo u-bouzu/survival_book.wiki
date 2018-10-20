@@ -1,2 +1,2 @@
 ## oukyusyoti   
-http://www.bousaihaku.com/cgi-bin/hp/index2.cgi?ac1=B105&Page=hpd2_tmp　　　
+http://www.bousaihaku.com/cgi-bin/hp/index2.cgi?ac1=B105&Page=hpd2_tmp
