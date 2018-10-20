@@ -7,3 +7,5 @@ https://goalp.com/first-aid-method-that-should-be-known-absolutely-in-mountainee
 ## rope
 http://www.fukuoka-shizennoie.jp/uminaka/img/facility/pdf/rope.pdf
 http://knots3d.com/knots/ja_ja/ALL
+## disaster 
+https://www.lifehacker.jp/2011/10/11026earthquakematome.html
