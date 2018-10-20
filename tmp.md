@@ -3,3 +3,4 @@ http://outdoor.geocities.jp/worldkuwagatalife/newpage9.html
 ## oukyusyoti   
 http://www.bousaihaku.com/cgi-bin/hp/index2.cgi?ac1=B105&Page=hpd2_tmp
 http://www.cokhimaihienthanhcongxanh.com/oukyuu.html
+https://goalp.com/first-aid-method-that-should-be-known-absolutely-in-mountaineering
