@@ -14,4 +14,4 @@ https://matome.naver.jp/odai/2133440833162534901
 ## foods
 https://www.wareko.jp/blog/post-19868#i-13
 
--三角巾で包帯をつくる
+- 三角巾で包帯をつくる
